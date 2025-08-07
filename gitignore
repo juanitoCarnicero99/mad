@@ -1,0 +1,23 @@
+# This is a comment, which is ignored by Git.
+
+# Ignore all files that end with a .log extension.
+*.log
+
+# Ignore the 'build' directory and all its contents.
+build/
+
+# Ignore the 'node_modules' directory for Node.js projects.
+node_modules/
+
+# Ignore all files named '.env'.
+.env
+
+# But do not ignore 'public/.env' file.
+!/public/.env
+
+# Ignore temporary files anywhere in the repository.
+**/temp
+
+# Ignore Mac OS system files.
+.DS_Store
+```
